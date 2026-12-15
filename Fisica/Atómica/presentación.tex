@@ -1,0 +1,244 @@
+% ====================================================================
+%  TALK (conference presentation) using the 'mul-beamer' class
+%
+%  Compile with XeLaTeX or LuaLaTeX (e.g. `make`, or `latexmk -xelatex talk.tex`).
+%  Overleaf: Menu -> Compiler -> XeLaTeX
+%
+%  All class options and commands are described in README.md;
+%  lecture.tex is the corresponding starting point for lectures.
+% ====================================================================
+%
+\documentclass[
+	fullFootings,% footer: slogan, author: short title, conference, date, slide number
+	slideTotalNumber,% slide numbers as "current/total"
+	ENlocalization,% English texts (DElocalization for German)
+	DElogo,% German MUL logo (overrides the logo of ENlocalization)
+	DEslogan,% German slogan (overrides the slogan of ENlocalization)
+	lightTitle,% light title slide (darkTitle for the dark version)
+	hideSidebar,% no sidebar (showSidebar for a sidebar with the table of contents)
+	classicFont% Latin Modern Sans (brandFont for Host Grotesk, the MUL brand font)
+]{mul-beamer}
+\hypersetup{pdfpagemode=FullScreen}% open the PDF in full-screen mode
+%
+% +-------------------------------+
+% | TITLE PAGE AND FOOTER CONTENT |
+% +-------------------------------+
+%
+\setTitleLogo{graphics/Logo-Universidad-de-Oviedo-verde-centrado.png}{graphics/Logo-Universidad-de-Oviedo-verde-centrado.png}
+\setSlogan{Universidad de Oviedo}
+% [short title for the footer]{full title for the title page}
+\title[Nd:YAG]{Emisión y absorción de la luz:\\ caracterización de un láser de diodo y espectroscopía/fluorescencia de Nd:YAG}
+% [short author list for the footer]{full author list with affiliations}
+\author[E. F. Vigil y Marco Fernández González]{Edgar Fernández Vigil y Marco Fernández González}
+% [short organisational unit for the footer (defaultFootings); keep it for multi-line affiliations]{full affiliations}
+\institute[Laboratorio de Física Atómica y Molecular]{Laboratorio de Física Atómica y Molecular — Universidad de Oviedo}
+
+% website on the closing slide (default unileoben.ac.at), e.g. of the group:
+% \website[https://www.unileoben.ac.at/...]{www.unileoben.ac.at/...}
+% QR code on the closing slide, e.g. linking to the group website or a paper
+% (static QR codes can be created at https://www.tu-chemnitz.de/urz/apps/qrcode/index.html.en; see README.md)
+\conference{Laboratorio de Física Atómica y Molecular}
+\date{Diciembre de 2026}
+% optional: title of the agenda slide (\agendaframe), default Inhalt/Outline by localization
+% \setAgendaTitle{Agenda}
+%
+% optional: partner logo(s) etc. on the title page (TikZ nodes)
+\additionsToTitlePage{%
+	\node[anchor=north west, shift={(0.04\paperheight,-0.04\paperheight)}] at (current page.north west) {%
+		\includegraphics[width=0.084\paperwidth]{graphics/logo-partner.pdf}%
+	};%
+}
+%
+%
+\begin{document}
+\beamerdefaultoverlayspecification{}% show all list items on each slide
+%
+\begin{frame}
+	\titlepage
+\end{frame}
+\agendaframe[Índice]
+\section{Introducción}
+\begin{frame}[t]{Objetivos y estrategia}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.48\textwidth}
+		\begin{block}{Caracterización del diodo}
+			\begin{itemize}
+				\item Medir la respuesta óptica frente a la corriente de inyección a $25\,^\circ\mathrm{C}$.
+				\item Calibrar la emisión libre frente a temperatura a $80\,\mathrm{mA}$.
+			\end{itemize}
+		\end{block}
+		\column{0.48\textwidth}
+		\begin{block}{Nd:YAG}
+			\begin{itemize}
+				\item Explorar la transmisión del cristal mientras cambia la longitud de onda de bombeo.
+				\item Medir la fluorescencia a $1064\,\mathrm{nm}$ tras cortar el bombeo y estimar $\tau$.
+			\end{itemize}
+		\end{block}
+	\end{columns}
+	\vspace{0.3em}
+	\centering
+\end{frame}
+
+\begin{frame}[t]{Montaje experimental: módulos A--G y LDC01}
+	\centering
+	\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+		\tikzset{modulo/.style={draw,rounded corners,minimum width=1.35cm,minimum height=0.85cm,align=center,font=\small}}
+		\node[modulo] (A) at (0.8,0) {\textbf{A}\\Diodo};
+		\node[modulo] (B) at (2.6,0) {\textbf{B}\\$f=20$ mm};
+		\node[modulo] (C) at (4.4,0) {\textbf{C}\\Nd:YAG};
+		\node[modulo] (D) at (6.2,0) {\textbf{D}\\$f=60$ mm};
+		\node[modulo] (E) at (8.0,0) {\textbf{E}\\Filtros};
+		\node[modulo] (F) at (9.8,0) {\textbf{F}\\$f=60$ mm};
+		\node[modulo] (G) at (11.6,0) {\textbf{G}\\Detector};
+		\foreach \a/\b in {A/B,B/C,C/D,D/E,E/F,F/G}
+			\draw[->,thick] (\a.east) -- (\b.west);
+		\node[draw,rounded corners,minimum width=4.0cm,minimum height=0.8cm,align=center] (ldc) at (3.0,-1.8)
+			{LDC01: control de $I$ y $T$,\\modulador y ganancia del fotodiodo};
+		\draw[<->,dashed] (ldc.north west) -- (A.south);
+		\draw[<->,dashed] (ldc.north east) -- (5.6,-0.7) -- (11.6,-0.7) -- (G.south);
+		\node[align=center,font=\small,text width=11.5cm] at (6.3,-2.7)
+			{B colima el haz; D colima fluorescencia; F la enfoca.\\E: filtros RG1000 + interferencial de $1064\,\mathrm{nm}$.};
+	\end{tikzpicture}
+	\vspace{0.3em}
+\end{frame}
+
+\section{Fundamento teórico}
+\begin{frame}[t]{Fundamento I: láser de diodo}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.50\textwidth}
+		\begin{block}{Emisión y umbral}
+			\begin{itemize}
+				\item A baja corriente domina la emisión espontánea.
+				\item Por encima de $I_{\mathrm{th}}$ domina la emisión estimulada y la salida crece casi linealmente.
+			\end{itemize}
+			\[
+				I_{\mathrm{fd}}\simeq m\left(I_{\mathrm{iny}}-I_{\mathrm{th}}\right),
+				\qquad I_{\mathrm{iny}}\ge I_{\mathrm{th}}.
+			\]
+		\end{block}
+		\column{0.46\textwidth}
+		\begin{block}{Sintonía térmica}
+			La temperatura desplaza la longitud de onda del diodo:
+			\[
+				\frac{\mathrm{d}\lambda}{\mathrm{d}T}
+				\simeq 0.25\,\mathrm{nm}/^\circ\mathrm{C}.
+			\]
+			El cambio de $T$ permite barrer la emisión a través de las bandas de absorción del Nd:YAG.
+		\end{block}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Fundamento II: niveles del Nd$^{3+}$ en YAG}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.52\textwidth}
+		\centering
+		\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+			\draw[thick] (0.8,3.0) -- (3.7,3.0);
+			\draw[thick] (0.8,2.0) -- (3.7,2.0);
+			\draw[thick] (0.8,0.9) -- (3.7,0.9);
+			\draw[thick] (0.8,0.0) -- (3.7,0.0);
+			\node[anchor=east,align=right] at (0.75,3.0) {$^4F_{5/2}$};
+			\node[anchor=east,align=right] at (0.75,2.0) {$^4F_{3/2}$};
+			\node[anchor=east,align=right] at (0.75,0.9) {$^4I_{11/2}$};
+			\node[anchor=east,align=right] at (0.75,0.0) {$^4I_{9/2}$};
+			\draw[->,very thick,blue] (1.2,0.1) -- (1.2,2.9);
+			\draw[->,thick,dashed] (2.0,2.9) -- (2.0,2.1);
+			\draw[->,very thick,red] (2.9,1.9) -- (2.9,1.0);
+			\draw[->,thick,dashed] (3.5,0.8) -- (3.5,0.1);
+			\node[font=\small,anchor=west] at (1.35,1.5) {bombeo};
+			\node[font=\small,anchor=west] at (2.95,1.45) {$1064\,\mathrm{nm}$};
+		\end{tikzpicture}
+		\column{0.46\textwidth}
+		\begin{block}{Ciclo de emisión}
+			\begin{itemize}
+				\item Bombeo: $^4I_{9/2}\to{}^4F_{5/2}$ a $804.4$, $808.4$, $812.9$ o $817.3\,\mathrm{nm}$.
+				\item Relajación no radiativa a $^4F_{3/2}$.
+				\item Emisión: $^4F_{3/2}\to{}^4I_{11/2}$ a $1064\,\mathrm{nm}$.
+			\end{itemize}
+		\end{block}
+		\[
+			I(t)=A\,e^{-(t-t_0)/\tau}+y_0,
+			\qquad \tau_{\mathrm{guion}}\sim250\,\mu\mathrm{s}.
+		\]
+	\end{columns}
+\end{frame}
+
+\section{Resultados y discusión}
+\begin{frame}[t]{R1 — Curva potencia–corriente a $25\,^\circ\mathrm{C}$}
+	\centering
+	\includegraphics[width=0.94\linewidth,height=0.69\textheight,keepaspectratio]{figuras/01_curva_PI.png}
+	\par\vspace{-0.2em}
+	\small Ajuste lineal en el régimen láser ($I_{\mathrm{iny}}\ge66\,\mathrm{mA}$); puntos subumbrales sin ajuste lineal.
+\end{frame}
+
+\begin{frame}[t]{R2 — Calibración térmica sin cristal, $80\,\mathrm{mA}$}
+	\centering
+	\includegraphics[width=0.94\linewidth,height=0.69\textheight,keepaspectratio]{figuras/02_calibracion_termica.png}
+	\par\vspace{-0.2em}
+	\small La curva cuadrática proporciona $I_0(T)$ para normalizar la señal medida con Nd:YAG.
+\end{frame}
+
+\begin{frame}[t]{R3 — Barrido térmico del Nd:YAG}
+	\centering
+	\includegraphics[width=0.94\linewidth,height=0.70\textheight,keepaspectratio]{figuras/03_transmision_absorcion.png}
+	\par\vspace{-0.2em}
+	\small Transmitancia relativa $=I_{\mathrm{cristal}}/I_0(T)$; la curva roja muestra la absorción normalizada.
+\end{frame}
+
+\begin{frame}[t]{R4 — Bandas observadas en el barrido térmico}
+	\centering
+	\includegraphics[width=0.92\linewidth,height=0.61\textheight,keepaspectratio]{figuras/04_minimos_transmision.png}
+	\begin{itemize}
+		\item Mínimo principal: $31\,^\circ\mathrm{C}$, transmitancia $3.20\,\%$, asociado a la línea de $808.4\,\mathrm{nm}$.
+		\item Hombros/mínimos secundarios: $13$, $19$, $27$ y $39$--$40\,^\circ\mathrm{C}$; el barrido no resuelve inequívocamente las cuatro líneas.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{R5 — Vida media de $^4F_{3/2}$}
+	\centering
+	\includegraphics[width=0.98\linewidth,height=0.78\textheight,keepaspectratio]{figuras/05_osciloscopio_completo.png}
+	\par\vspace{-0.3em}
+	\small $\tau=231.4\pm0.5\,\mu\mathrm{s}$ frente a $\sim250\,\mu\mathrm{s}$ del guion: diferencia relativa $-7.5\,\%$.
+\end{frame}
+
+\begin{frame}[t]{R6 — Discusión y limitaciones}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.49\textwidth}
+		\begin{block}{Resolución espectral}
+			\begin{itemize}
+				\item Ventana térmica: $10$--$40\,^\circ\mathrm{C}$.
+				\item Con $0.25\,\mathrm{nm}/^\circ\mathrm{C}$: $\Delta\lambda\approx7.5\,\mathrm{nm}$, frente a $\sim13\,\mathrm{nm}$ para cubrir las cuatro líneas.
+				\item La asignación de los hombros secundarios es, por tanto, indicativa.
+			\end{itemize}
+		\end{block}
+		\column{0.49\textwidth}
+		\begin{block}{Adquisición y precisión}
+			\begin{itemize}
+				\item Resistencia y ganancia cambian en pasos discretos para mantener la señal por debajo de la saturación del fotodiodo ($4\,\mathrm{V}$).
+				\item Resolución vertical del osciloscopio ($\approx7.7\,\mathrm{mV}$).
+				\item No hay repeticiones: no se asignan barras de error experimentales; las incertidumbres indicadas proceden de los ajustes.
+			\end{itemize}
+		\end{block}
+	\end{columns}
+\end{frame}
+
+\section{Conclusiones}
+\begin{frame}[t]{Conclusiones}
+	\centering
+	\begin{tabular}{lll}
+		\textbf{Magnitud} & \textbf{Resultado} & \textbf{Lectura física}\\
+		\hline
+		Umbral del diodo & $65.17\pm0.14\,\mathrm{mA}$ & Cambio al régimen láser\\
+		Temperatura óptima & $31\,^\circ\mathrm{C}$ & Mínimo de transmisión: $808.4\,\mathrm{nm}$\\
+		Vida media $\tau$ & $231.4\pm0.5\,\mu\mathrm{s}$ & Compatible en orden con $\sim250\,\mu\mathrm{s}$\\
+	\end{tabular}
+	\vspace{1.2em}
+	\begin{block}{Síntesis}
+		La respuesta $P$--$I$ revela un umbral definido; la absorción resonante del Nd:YAG identifica la banda dominante y la fluorescencia confirma la escala temporal del nivel metaestable.
+	\end{block}
+\end{frame}
+%
+% Slide total is counted up to here; no unmeasured or backup slides are included.
+\lastslide
+%
+\end{document}

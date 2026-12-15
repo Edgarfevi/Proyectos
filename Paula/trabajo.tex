@@ -1,0 +1,474 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[a4paper,includeheadfoot,left=2.5cm,right=2.5cm,top=3cm,bottom=3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{azuloscuro}{HTML}{17365D}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1em}
+\setstretch{1.5}
+\setlength{\headheight}{15pt}
+
+\titleformat{\part}[block]
+  {\centering\normalfont\normalsize\bfseries}
+  {\MakeUppercase{\partname}\ \thepart.}
+  {0.55em}
+  {\MakeUppercase}
+\titlespacing*{\part}{0pt}{0pt}{0.25em}
+
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}
+  {\thesection.}
+  {0.8em}
+  {}
+\titleformat{\subsection}
+  {\normalfont\normalsize\itshape\bfseries}
+  {\thesubsection.}
+  {0.8em}
+  {}
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\itshape}
+  {\thesubsubsection.}
+  {0.8em}
+  {}
+\titlespacing*{\section}{0pt}{1.5em}{0.25em}
+\titlespacing*{\subsection}{0pt}{1.5em}{0.25em}
+\titlespacing*{\subsubsection}{0pt}{1.5em}{0.25em}
+
+\setlength{\cftbeforepartskip}{1em}
+\setlength{\cftbeforesecskip}{0.45em}
+\setlength{\cftbeforesubsecskip}{0.15em}
+\renewcommand{\cfttoctitlefont}{\hfill\normalsize\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftpartfont}{\bfseries}
+\renewcommand{\cftpartpagefont}{\bfseries}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}
+\renewcommand{\theHsection}{\thepart.\arabic{section}}
+\renewcommand{\theHsubsection}{\thepart.\arabic{section}.\arabic{subsection}}
+\renewcommand{\theHsubsubsection}{\thepart.\arabic{section}.\arabic{subsection}.\arabic{subsubsection}}
+
+\newcommand{\materia}{Filosofía del Derecho}
+\newcommand{\titulo}{Suerte epistémica y azar}
+\newcommand{\autor}{Paula Bertólez Alonso, Paula Díaz González, Miguel Ángel Buznego Díaz}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\fancyhead[L]{\small\scshape\materia}
+\fancyhead[R]{\small\itshape\titulo}
+\fancyfoot[R]{\thepage}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0.5pt}
+  \renewcommand{\footrulewidth}{0.5pt}
+  \fancyhead[L]{\small\scshape\materia}
+  \fancyhead[R]{\small\itshape\titulo}
+  \fancyfoot[R]{\thepage}
+}
+
+\title{{\LARGE\bfseries SUERTE EPISTÉMICA Y AZAR\\[0.5em]\normalsize Filosofía del Derecho}}
+\author{Paula Bertólez Alonso\\Paula Díaz González\\Miguel Ángel Buznego Díaz\\[0.5em]4A -- Grupo 9}
+\date{}
+
+\begin{document}
+
+\begin{titlepage}
+  \begin{spacing}{1}
+    \setlength{\parskip}{0pt}
+    \maketitle
+    \thispagestyle{empty}
+    \vfill
+    \begin{center}
+      \IfFileExists{uniovi.png}{\includegraphics[width=0.6\linewidth]{uniovi.png}\\[1em]}{}
+      GRADO EN DERECHO\\
+      Oviedo
+    \end{center}
+    \vfill
+  \end{spacing}
+\end{titlepage}
+
+\setcounter{page}{2}
+\tableofcontents
+\clearpage
+
+\part{Introducción y delimitación del objeto}
+\setcounter{section}{1}
+
+\subsection{Tipos de suerte}
+
+Todo sistema jurídico aspira a ordenar la convivencia con normas claras, racionales y justas, para evitar decisiones arbitrarias. Pero, cuando la Filosofía del Derecho observa cómo funcionan realmente las instituciones, descubre que también influyen factores imprevisibles que ni las personas ni quienes aplican las normas pueden controlar por completo. Para entenderlo mejor, conviene distinguir tres formas de contingencia:
+
+\begin{itemize}
+    \item La \textbf{suerte azar} ocurre cuando un hecho inesperado cambia el resultado de una acción, aunque la persona no pueda controlarlo. Por ejemplo, alguien dispara con intención de herir, pero una ráfaga de viento desvía la bala. Según el resultado, la víctima puede sufrir una lesión o morir, aunque la intención del autor fuera la misma.
+    \item La \textbf{suerte epistémica} aparece cuando alguien llega a una conclusión verdadera por casualidad, sin contar con razones o pruebas suficientes. Por ejemplo, cuando un tribunal declara culpable a una persona y, por casualidad, acierta. Sin embargo, su decisión se basó en prejuicios y pruebas poco fiables, no en una investigación sólida.
+    \item La \textbf{suerte moral} se da cuando juzgamos a una persona por circunstancias que influyen en sus decisiones, pero que ella no eligió ni controla por completo, como la época, la educación o una situación extrema. Por ejemplo, una persona que crece en un entorno donde la violencia se considera normal puede aprender a verla como una forma aceptable de resolver conflictos. Al juzgar sus actos, influye una circunstancia que no eligió: la educación y el ambiente en los que se creció.
+\end{itemize}
+
+\subsection{¿Cómo conocemos?}
+
+Las ciencias naturales suelen estudiar los fenómenos observándolos directamente y realizando experimentos. El Derecho, en cambio, es una disciplina práctica y normativa. Trata de analizar cómo se aplican las normas, cómo se resuelven los conflictos y qué razones justifican las decisiones. Por eso, la presencia de la suerte en el Derecho se descubre examinando cómo razonan y actúan las instituciones jurídicas.
+
+La reconocemos, por ejemplo, cuando comparamos lo que ocurrió realmente con lo que puede reconstruirse a partir de las pruebas de un juicio. Los hechos pueden haber sucedido de una manera, pero el tribunal debe conocerlos mediante testimonios, documentos y otros elementos que pueden ser incompletos o poco claros. También advertimos la influencia de la suerte cuando conductas similares reciben respuestas distintas según la época, el tribunal o las circunstancias del caso.
+
+Además, podemos detectarla al preguntarnos de dónde vienen nuestras ideas sobre lo justo. Nuestras opiniones pueden parecer propias, pero estar influidas por la educación y la cultura en las que crecimos. Analizarlas permite ver si las hemos formado mediante una reflexión personal o si, en parte, las hemos heredado sin cuestionarlas.
+
+\textbf{¿Cómo delimitamos el objeto de estudio de la suerte en la Filosofía del Derecho?} Delimitar el objeto significa precisar qué aspecto de la suerte se va a estudiar. En Filosofía del Derecho, no se trata simplemente de describir un accidente, un delito o las circunstancias de una persona. Se trata de analizar cómo el sistema jurídico interpreta esos hechos, atribuye responsabilidades y justifica sus decisiones.
+
+En la \textbf{suerte azar}, el objeto no es explicar la causa física del accidente, sino examinar si es legítimo que el Derecho imponga una sanción más grave debido a un resultado fortuito. Por ejemplo, si dos personas actúan con la misma intención, pero por un imprevisto una causa un daño más grave que la otra, se plantea si esa diferencia en el resultado justifica una diferencia en la pena.
+
+En la \textbf{suerte epistémica}, el objeto no es el delito en sí, sino la relación entre las pruebas y la decisión judicial. Se analiza si la resolución está realmente justificada por las pruebas disponibles y por un razonamiento fiable. Un tribunal podría acertar sobre lo ocurrido por casualidad; por eso, también importa saber si llegó a su conclusión mediante pruebas suficientes y razones sólidas.
+
+En la \textbf{suerte moral}, el objeto son los criterios que utiliza el Derecho para atribuir responsabilidad y valorar las decisiones de las personas. Se pregunta si el ordenamiento las trata como agentes capaces de decidir libremente o si las juzga atendiendo, de forma insuficiente, a factores que no eligieron, como su educación o su entorno.
+
+\subsection{¿Cómo conocemos los hechos en el proceso judicial? ¿Mediante una reconstrucción discursiva o una verdad demostrativa?}
+
+El proceso judicial busca averiguar qué ocurrió para que el juez pueda aplicar la norma correspondiente. Sin embargo, el juez no presencia los hechos discutidos. Para conocerlos, debe reconstruirlos a partir de pruebas. Esas pruebas se presentan, interpretan y cuestionan mediante el lenguaje durante el procedimiento.
+
+Por ello, el conocimiento que se obtiene en un juicio no es una copia exacta de la realidad. Es una reconstrucción elaborada a partir de la información disponible. Esta reconstrucción puede acercarse a lo que realmente sucedió, pero también puede ser incompleta, ya que quizá falten pruebas, los testimonios no coincidan o un documento admita varias interpretaciones.
+
+Aquí aparece la diferencia entre una reconstrucción procesal y una verdad demostrativa. En una demostración matemática, por ejemplo, se parte de unos principios y se siguen pasos lógicos hasta obtener una conclusión necesaria. En un proceso judicial, en cambio, la decisión depende de pruebas sobre hechos concretos y de cómo se valoran. Por eso, no siempre es posible alcanzar una certeza absoluta sobre lo ocurrido.
+
+Esto no significa que el juez pueda decidir de cualquier manera. La decisión debe apoyarse en pruebas y razones que puedan explicarse y examinarse. El juez tiene que mostrar cómo valoró los elementos del caso y por qué considera que respaldan su conclusión. A su vez, las partes pueden discutir las pruebas, señalar contradicciones y proponer interpretaciones distintas. Así, la resolución puede someterse a crítica y revisión.
+
+Este modo de conocer también permite entender el riesgo de la suerte epistémica, esto es, que un juez podría acertar sobre lo ocurrido por casualidad, aunque las pruebas o el razonamiento no fueran suficientes para justificar su decisión. Por eso, no basta con que la conclusión resulte verdadera; también importa que se haya alcanzado mediante un proceso razonado y respaldado por pruebas. El objetivo es reducir el riesgo de que la sentencia sea un simple acierto casual.
+
+\subsection{¿Cómo pueden la motivación judicial y el pensamiento crítico ciudadano frenar el azar?}
+
+Las normas a veces admiten más de una interpretación. Una palabra puede ser ambigua o una regla puede no indicar claramente cómo resolver un caso concreto. En esas situaciones, el juez debe elegir entre varias interpretaciones posibles.
+
+Si elige una opción guiado por su estado de ánimo, su decisión puede depender de las circunstancias del momento. Así, ante casos parecidos, podrían tomarse decisiones diferentes sin una razón jurídica suficiente.
+
+La argumentación jurídica ayuda a limitar ese riesgo. El juez debe explicar por qué escoge una interpretación y mostrar que es coherente con las normas y con las decisiones anteriores del sistema. De este modo, la resolución no queda como una preferencia personal, y sus razones pueden ser examinadas y discutidas.
+
+Si hablamos de la obediencia a la ley y a la influencia de la cultura, podemos decir que las personas crecen en una sociedad y aprenden desde pequeñas un idioma, unas costumbres y ciertas ideas sobre lo correcto. No eligen por completo el entorno que influye en su manera de pensar. Por eso, a veces obedecen las leyes simplemente porque siempre han vivido de esa manera o porque su comunidad les ha enseñado a aceptar el orden existente.
+
+Obedecer una norma por costumbre no significa necesariamente haber reflexionado sobre ella. Incluso si la norma resulta justa, quien la acata sin examinarla puede haber llegado a esa conclusión por casualidad, sin comprender las razones que la justifican, entrando aquí la suerte epistémica.
+
+Por ello se propone analizar las normas y preguntarse qué hay detrás de ellas. La alétheia consiste aquí en mirar más allá de etiquetas como «legalidad» o «seguridad jurídica» y examinar qué significan en cada caso. Esto no implica rechazar todas las leyes, sino evaluar sus razones y consecuencias.
+
+Así, tanto el juez como el ciudadano pueden adoptar una actitud reflexiva; por un lado, el juez justifica sus interpretaciones y, por otro, el ciudadano no considera incuestionable todo lo que ya está establecido. El pensamiento crítico permite reconocer cuándo una decisión o una obediencia se apoya en razones y cuándo depende, en cambio, de la inercia, la presión o el azar.
+
+\subsection{¿Cómo influye el azar histórico en la validez y la justicia de las leyes?}
+
+La relación entre el Derecho y la justicia se vuelve especialmente compleja cuando una conducta puede considerarse legal en una época o bajo un régimen político, pero ilegal en otro. La persona no elige necesariamente cuándo nace ni qué sistema jurídico encuentra. Por eso, sus derechos y obligaciones pueden depender de circunstancias históricas ajenas a su voluntad.
+
+Entonces cabe plantearse lo siguiente: ¿una norma es válida simplemente porque se aprobó siguiendo las reglas del sistema, o también debe cumplir ciertos criterios de justicia?
+
+Para los iuspositivistas, una ley represiva aprobada por un régimen autoritario puede ser válida dentro del sistema si se dictó conforme a sus reglas. Una ley democrática posterior que protege la libertad de expresión también puede ser válida en el sistema que la aprobó. Pero que ambas sean jurídicamente válidas en sus respectivos contextos no significa que sean igual de justas. La vida de una persona puede estar sometida a normas muy distintas según el régimen y la época en los que le toca vivir. Su situación queda condicionada por el azar histórico de haber nacido bajo un sistema más justo o represivo.
+
+Para los iusmoralistas, existen principios morales universales, que permiten cuestionar o invalidar normas positivas que los contradigan. A primera vista, esta corriente parece que ofrece una protección frente a las leyes injustas, pero quienes interpretan esos principios también viven en una época y cultura determinadas. Y volvemos al principio: los iusmoralistas pueden discrepar sobre qué exige la justicia.
+
+Entonces aparecen el iuspositivismo incluyente y el neoconstitucionalismo, reconociendo que la validez de las normas depende, en parte, de las reglas del sistema jurídico, pero señalando que algunos ordenamientos incorporan expresamente principios y valores morales en sus constituciones. Y, al aparecer en una Constitución, las demás normas deben interpretarse de manera compatible con ellos. Esto permite cuestionar normas que, aunque hayan sido aprobadas mediante un procedimiento formal, puedan entrar en conflicto con derechos fundamentales. Lo que ocurre es que los principios constitucionales se expresan en términos generales para poder aplicarse a situaciones muy distintas y, en consecuencia, esa amplitud también hace que su significado no siempre sea evidente. Aquí la suerte aparece porque la norma no determina por sí sola una única respuesta. El resultado puede depender, en parte, de qué juez resuelve el caso y de cómo interpreta esos principios. Así, dos tribunales podrían llegar a conclusiones distintas ante situaciones parecidas, no necesariamente por una diferencia en los hechos, sino por el margen de interpretación que deja la Constitución, introduciendo una forma de azar interpretativo o judicial. No obstante, estos modelos reducen el riesgo de que se apliquen normas injustas sin reflexión, porque permiten contrastarlas con principios constitucionales, pero sin eliminar por completo la contingencia.
+
+\subsection{¿Qué papel debe asumir el juez cuando hay incertidumbre?}
+
+Los jueces tienen la obligación de resolver los casos que llegan a los tribunales. Es cierto que existe cierta incertidumbre porque, como ya dije, los jueces no presenciaron los hechos. Esa incertidumbre no siempre puede eliminarse, pero el juez sí debe hacerse responsable de cómo decide.
+
+Mientras que el \textbf{jurista acomodado} presenta el Derecho como si fuera un sistema completamente claro y neutral, en el que basta con aplicar la ley de manera automática. Su postura podría resumirse en la frase «la ley es la ley», evitando preguntarse si las pruebas son débiles, si una norma admite otras interpretaciones o si aplicarla literalmente puede causar un resultado injusto. Pero aplicar una regla sin examinar sus efectos no elimina la responsabilidad del juez. Puede ocultar sus propios prejuicios detrás de una supuesta neutralidad y hacer parecer inevitable una decisión que también dependía de cómo valoró las pruebas o interpretó la norma. De ese modo, la suerte de la persona afectada queda demasiado expuesta a errores del proceso, a la calidad de las pruebas o a la interpretación que se adopte.
+
+El \textbf{jurista crítico}, por su lado, reconoce que las decisiones jurídicas no se toman siempre en condiciones de certeza total. Sabe que las pruebas pueden ser incompletas y que aplicar una norma puede exigir elegir entre interpretaciones o valores distintos. Por eso, no trata sus conclusiones como verdades automáticas, sino que revisa las razones que las sostienen y reconoce que una decisión puede favorecer ciertos valores por encima de otros. Esta actitud no significa que el juez pueda decidir según sus preferencias personales. Significa que debe examinar con cuidado la incertidumbre y explicar por qué considera justificada su decisión. Si la aplicación de una norma produce un resultado problemático, el juez debe analizarlo y justificar su respuesta, en lugar de presentarlo como una consecuencia inevitable.
+
+Y \textbf{¿cómo evitar que la crítica se convierta en una decisión arbitraria?} Para que el juez no sustituya la ley por su opinión personal, el enfoque neoinstitucionalista exige justificar la decisión de dos maneras. La justificación interna comprueba que la conclusión se desprenda lógicamente de las premisas utilizadas (los hechos que se consideran probados y las normas aplicadas). La justificación externa examina si esas premisas están bien fundamentadas (si las pruebas respaldan la reconstrucción de los hechos, si la interpretación de la norma es razonable y si la decisión es coherente con los principios del sistema). Además, es importante la coherencia, pues el juez debe considerar cómo encaja su decisión con otras normas y principios relevantes. Y, cuando hay valores en tensión, debe explicar por qué da más peso a unos que a otros en ese caso concreto, teniendo en cuenta las consecuencias de su decisión.
+
+\subsection{¿Qué relación tiene el individuo con el Estado y qué diferencia hay entre obligación legal, política y moral?}
+
+El Estado crea y aplica normas, y puede sancionar a quienes no las cumplen. Pero ¿por qué debemos obedecer las normas? Para estudiar la relación entre el individuo y el Estado, conviene distinguir la descripción (explica cómo se organiza el poder y por qué, de hecho, las personas obedecen) de la justificación (pregunta si ese poder tiene razones legítimas para exigir obediencia). Esta diferencia es importante porque nuestras creencias y conductas están influidas por circunstancias que no elegimos, como el lugar y la época en que nacemos, el gobierno bajo el que vivimos y la educación que recibimos.
+
+Entre las vías de justificación del Estado, aquí nos centraremos en la \textbf{vía racional de Kant}. Su propuesta no basa la legitimidad en la fuerza, la religión o el simple desarrollo histórico, sino en razones que puedan examinarse públicamente. Que una persona haya aprendido a aceptar una norma no demuestra que esta sea justa. Para Kant, la pregunta es si la norma puede justificarse mediante principios compatibles con la libertad de todos, y no solo si una autoridad la impone o una sociedad la considera normal.
+
+Para entender mejor el problema, voy a poner un ejemplo. Imaginemos a dos ciudadanos que viven bajo una ley que prohíbe criticar al gobierno. Uno la obedece porque desde niño le enseñaron que cuestionar a la autoridad está mal; el otro, por miedo al castigo. Sus motivos difieren, pero ninguno demuestra que la prohibición sea justa, ya que ambos explican la conducta sin justificar la ley. Haber nacido en una sociedad que normaliza la censura puede explicar que alguien acepte la norma, pero no basta para legitimarla. Y por ello entramos en la distinción entre obligación legal, política y moral, ya que es lo que permite separar lo que la suerte explica de lo que la razón justifica.
+
+\textbf{La obligación legal} nace de la validez de una norma dentro de un sistema jurídico. Exige ajustar la conducta a lo que la ley prescribe y puede hacerse cumplir mediante sanciones. Pero cumplir la ley no significa necesariamente estar de acuerdo con ella. Esta obligación está expuesta a la suerte. No elegimos el país ni el sistema jurídico bajo el que nacemos o vivimos, y esos factores determinan qué normas nos obligan. Además, dos personas que cometen la misma infracción pueden tener resultados distintos, pues una puede ser descubierta y sancionada, mientras que la otra no. Así, la obligación legal regula la conducta externa, pero no demuestra por sí sola que la norma sea justa ni que la persona haya actuado con plena libertad.
+
+\textbf{La obligación política} no depende solo de que el Estado exista y tenga poder para sancionar. Pregunta si sus instituciones pueden justificarse ante quienes viven bajo ellas. Desde una perspectiva kantiana, el criterio no es que la población acepte de hecho una norma, sino que esta pudiera ser aceptada por personas libres e iguales. La suerte epistémica puede afectar ese juicio. Quien crece bajo un régimen autoritario, donde nunca se permite cuestionar al gobierno, quizá aprenda a considerar normal ese sistema. Esa educación explica su punto de partida, pero no demuestra que las instituciones sean legítimas. Para poder examinarlas, es esencial la libertad de expresar y discutir públicamente las ideas.
+
+\textbf{La obligación moral} nace de la conciencia autónoma y no puede imponerse mediante una sanción. Una persona puede cumplir una ley por miedo, sin creer que sea justa; también puede actuar por convicción, porque considera que su principio es correcto. Para Kant, la moral exige guiarse por razones que puedan valer para todos, no limitarse a obedecer por temor o costumbre. Aquí aparece la suerte moral, ya que la educación, la época y las circunstancias que no elegimos influyen en nuestras creencias y decisiones.
+
+\subsection{¿Puede justificarse castigar a quien actúa condicionado por circunstancias que no eligió?}
+
+Para justificar la pena, cabe preguntarnos si esa persona merece un castigo por lo que hizo y qué finalidad tiene imponerlo. La suerte constitutiva es la influencia de los rasgos y disposiciones que forman a una persona. La suerte circunstancial se refiere a las situaciones que le toca afrontar. No obstante, esto no significa que nadie sea responsable de sus actos, pero sí plantea cuánto control debe tener una persona sobre lo que hace para que el castigo sea justo.
+
+Las teorías retribucionistas justifican la pena como una respuesta justa al delito cometido. A veces la pena depende del resultado concreto, aunque dos personas hayan actuado con una imprudencia semejante. La dificultad es que el merecimiento del castigo presupone que la persona tuvo suficiente libertad y control. Pero si su carácter y sus circunstancias influyeron en su decisión de maneras que no eligió, resulta más difícil sostener que merece exactamente el mismo reproche que alguien que actuó con mayor capacidad de control. Imaginemos a dos conductores que conducen de forma igualmente peligrosa. Uno atropella a una persona que aparece en la carretera; el otro, por casualidad, no encuentra a nadie y no causa lesiones. El daño causado es distinto, pero la diferencia de resultado depende de la suerte moral. Surge entonces la pregunta de si es justo castigar mucho más al primero cuando ambos asumieron un riesgo parecido.
+
+Las teorías utilitaristas justifican la pena por sus posibles beneficios futuros. No necesitan basar toda la justificación en la idea de que el infractor tenía una libertad absoluta. Pueden considerar cómo influyeron en su conducta su historia y sus circunstancias, por ejemplo, al valorar qué intervención podría ayudar a evitar nuevos delitos. Pero también presenta riesgos: si lo único importante fuera conseguir un resultado social beneficioso, podría parecer aceptable imponer castigos excesivos para disuadir a los demás. Por eso la pena debe respetar límites de justicia.
+
+La suerte también puede influir en lo que una persona sabe y en las oportunidades que ha tenido para comprender o cuestionar las normas. Alguien puede haber crecido con pocas oportunidades educativas o rodeado de violencia. Esto no demuestra por sí solo que no sea responsable de un delito, pero invita a valorar con cuidado qué sabía, qué podía comprender y qué alternativas reales tenía.
+
+\newpage
+
+\part{Respuesta del Derecho frente a la suerte}
+\setcounter{section}{0}
+
+\section{De la seguridad jurídica formalista a la justicia procedimental}
+
+\subsection{¿Cómo combate la pretensión de corrección el azar, la suerte epistémica y la suerte moral?}
+
+La pretensión de corrección significa que el Derecho no presenta sus decisiones como simples elecciones, sino como decisiones que deben poder justificarse mediante razones. Es la forma en que el Derecho se compromete a no depender del azar. Un juez o un legislador no debería limitarse a decir «he decidido esto», sino explicar por qué considera que su decisión es correcta.
+
+La pretensión de corrección también permite distinguir entre acertar por casualidad y llegar a una conclusión respaldada por pruebas. Por ejemplo, un tribunal podría condenar a una persona basándose en prejuicios sobre su origen social y, aun así, acertar quién cometió el delito. Aunque la persona fuera culpable, la decisión no estaría bien justificada, porque no se habría basado en pruebas fiables. Para que una sentencia sea correcta en sentido jurídico, no basta con que coincida con lo ocurrido; también debe apoyarse en pruebas y argumentos que puedan examinarse.
+
+La suerte moral, por su parte, aparece cuando las consecuencias de una acción dependen de factores que la persona no controla. Imaginemos a dos conductores que actúan con la misma imprudencia y asumen el mismo riesgo. Uno atropella a alguien porque, por casualidad, hay una persona en la carretera; el otro no causa daños porque no se cruza con nadie. Aunque sus conductas sean parecidas, el resultado puede llevar a imponerles penas distintas. Aunque el Derecho reconozca parcialmente este problema, siguen existiendo diferencias de sanción que dependen del resultado. La pretensión de corrección no obliga a igualar las penas, sino a justificar con razones por qué esa diferencia es admisible.
+
+La suerte afecta también a quienes crean, interpretan y aplican el Derecho. La educación, la cultura y la época de un jurista moldean sus ideas de lo justo. Por ello, ninguna sociedad puede asegurar que las suyas estén libres de condicionamientos históricos. Por eso Alexy entiende la corrección como una exigencia y no como una garantía, estableciendo que toda decisión jurídica debe aspirar a justificarse con razones y permanecer abierta a la crítica y a la revisión, precisamente porque esa aspiración puede incumplirse.
+
+\subsection{¿Por qué la codificación y la aplicación mecánica de la ley no logran eliminar el azar?}
+
+La codificación y el Estado de Derecho legalista prometían que las personas podrían saber de antemano qué consecuencias tendrían sus actos. Según esta idea, las leyes formarían un sistema claro y completo, y el juez se limitaría a aplicar la norma al caso, como si fuera la «boca que pronuncia las palabras de la ley». Así, las decisiones no dependerían de la personalidad o el criterio de cada juez y la suerte parecería desaparecer. Sin embargo, esa certeza es solo aparente.
+
+En primer lugar, ningún legislador puede prever todos los problemas que surgirán en la sociedad. Hay casos que la ley no contempla, normas que dejan dudas o reglas que parecen contradecirse. Cuando esto ocurre, la respuesta puede depender de que el legislador haya previsto o no una situación concreta. Por ejemplo, los códigos del siglo XIX se elaboraron para una sociedad principalmente agraria y artesanal. Cuando la industrialización trajo accidentes causados por máquinas, las leyes no siempre ofrecían una protección adecuada a los trabajadores. En algunos casos, el trabajador debía demostrar que el empresario había actuado con culpa, aunque conseguir esa prueba fuera muy difícil. Su protección dependía, en parte, de la época en la que vivía y de que el Derecho todavía no hubiera desarrollado reglas específicas para esos riesgos.
+
+En segundo lugar, aunque el juez aplicara la ley de forma mecánica, eso no eliminaría la suerte, sino que trasladaría el problema al momento en que se redactó la norma. Si una ley ofrece una solución justa, pero nadie la ha elegido tras valorar las razones del caso, el resultado sería justo por casualidad. El juez podría aplicarla correctamente y el ciudadano cumplirla, pero ambos dependerían de que el legislador hubiera acertado al redactarla.
+
+Por último, aunque la ley parezca clara, sus palabras pueden admitir más de una interpretación. Entonces, el resultado puede depender de qué juez resuelve el caso y del sentido que atribuye a la norma y, así, dos jueces podrían decidir de manera distinta ante situaciones parecidas.
+
+Reconocer que el juez interpreta las normas tiene dos consecuencias. Por un lado, hace visible la suerte, ya que la decisión puede depender de qué juez resuelve el caso y de su formación o manera de entender los problemas. Por otro, puede aumentar el riesgo de arbitrariedad si el juez decide sin explicar sus razones. Por eso, cuando la aplicación mecánica de la ley deja de ser una respuesta suficiente, el juez debe justificar su interpretación y mostrar por qué es razonable. La justicia vuelve así a formar parte del debate jurídico, como una exigencia de explicar y someter las decisiones a crítica.
+
+\subsection{¿Cómo ayudan el diálogo y los procedimientos imparciales a frenar la suerte?}
+
+Si no existe una forma mecánica de resolver todos los casos ni una única idea de justicia que todas las personas compartan, ¿cómo podemos decidir qué normas y decisiones son aceptables?
+
+Rawls propone imaginar que escogemos las reglas de la sociedad sin saber qué posición ocuparemos en ella (si tendremos riqueza o pocos recursos, qué capacidades tendremos o en qué familia naceremos), llamado el velo de ignorancia. La idea se relaciona con la suerte porque nadie elige las ventajas o desventajas con las que nace. Si no supiéramos qué lugar nos tocará, tendríamos motivos para elegir principios que no favorezcan solo a quienes parten con más ventajas. Así, la suerte de nuestro nacimiento no decidiría las reglas en beneficio propio.
+
+Habermas y Alexy destacan la importancia de discutir las decisiones y sus razones. Cada persona puede tener ideas sobre la justicia influidas por su educación y su cultura. Para evitar que esas ideas se acepten solo por costumbre, deben poder ponerse a prueba en un diálogo donde las personas puedan participar y cuestionarlas en condiciones de igualdad y libertad. Una convicción no queda justificada simplemente porque alguien la haya aprendido desde pequeño; debe poder defenderse con razones frente a las objeciones de los demás. El diálogo no garantiza que siempre se alcance la respuesta correcta, pero ayuda a descubrir prejuicios y reduce el riesgo de que una decisión dependa de ideas que nadie ha examinado.
+
+Los procedimientos jurídicos también ayudan a limitar el azar. Establecen de antemano quién toma las decisiones, qué pruebas pueden tenerse en cuenta y qué opciones existen para recurrir. Por ejemplo, aunque la ley no ofrezca una respuesta evidente para un caso, las partes pueden presentar argumentos y pruebas, y cuestionar la decisión mediante los recursos previstos. El procedimiento no asegura un resultado perfecto, pero hace que la solución no dependa solo de una casualidad o de la voluntad de quien decide.
+
+\section{Los límites morales del Derecho. ¿Cómo blindar las normas frente al azar?}
+
+\subsection{¿Cómo protegen al ciudadano frente al azar las exigencias formales de Fuller?}
+
+Fuller sostiene que, para que un sistema funcione realmente como Derecho, sus normas deben cumplir ciertas condiciones: ser generales, públicas, claras, no contradictorias, no retroactivas, posibles de cumplir, relativamente estables y aplicadas por las autoridades de acuerdo con lo que dicen. Estas exigencias buscan que las personas puedan conocer las reglas y orientar su conducta. Cuando no se cumplen, la situación de cada ciudadano depende más del azar que de normas previsibles.
+
+Si las leyes son secretas, confusas o contradictorias, una persona puede incumplirlas sin haber tenido una oportunidad razonable de saber qué exigían. En ese caso, obedecer se convierte casi en una cuestión de suerte: alguien puede acertar qué norma se aplicará y otra persona, en circunstancias parecidas, no.
+
+La prohibición de aplicar una ley retroactivamente protege frente a otro tipo de azar. Si alguien recibe un castigo por una conducta que era legal cuando la realizó, su responsabilidad depende de una norma que no podía prever.
+
+También es importante que las normas puedan cumplirse y no cambien constantemente. Si una ley exige algo imposible o varía tanto que nadie sabe qué regla está vigente, las personas no pueden planificar su conducta con seguridad. Su situación dependerá de qué norma rija justo en ese momento.
+
+Por último, las autoridades deben aplicar las normas de forma coherente con lo que establecen. Si una misma infracción se sanciona unas veces y otras se ignora sin una razón clara, el resultado depende del funcionario o juez que le toque a cada persona.
+
+\subsection{¿Cómo transformó el azar histórico del nazismo el pensamiento jurídico de Radbruch?}
+
+Antes de la experiencia nazi, Radbruch sostenía que la razón no podía demostrar de forma definitiva qué era justo. Como las personas podían discrepar sobre la justicia, consideraba importante dar prioridad a la seguridad jurídica, ya que seguir las leyes vigentes ofrecía un orden común y permitía prever las consecuencias de las acciones. Esta postura aceptaba que, cuando no se podía saber con certeza qué era justo, la sociedad debía atenerse a lo que el legislador había establecido.
+
+La llegada del régimen nazi y sus leyes extremadamente injustas llevó a Radbruch a revisar esa posición. Observó que la idea de que «la ley es la ley» podía impedir que los juristas cuestionaran normas que vulneraban gravemente la justicia. Su propio cambio de pensamiento muestra cómo el azar histórico puede influir en las ideas, pues vivir esa época le hizo enfrentarse a un problema que quizá no habría visto del mismo modo en otras circunstancias.
+
+A partir de esa experiencia, Radbruch defendió que existen límites que ninguna ley debería sobrepasar. A esos límites se los puede llamar Derecho supralegal, entendiéndolo como principios de justicia que permiten cuestionar una norma, aunque haya sido aprobada siguiendo los procedimientos establecidos. Esto no significa que toda ley discutible deje de ser válida. La idea es que, cuando una norma alcanza un grado extremo de injusticia, no basta con decir que fue aprobada legalmente para justificar su aplicación.
+
+\subsection{¿Cuándo pierde validez una ley extremadamente injusta y cómo influye la suerte en su juzgamiento?}
+
+La fórmula de Radbruch plantea que una ley puede perder su autoridad cuando es extremadamente injusta. Tiene dos ideas. Primero, si una ley contradice la justicia de forma insoportable, la justicia debe prevalecer sobre la norma escrita. Segundo, si una ley niega deliberadamente la igualdad, que es un principio básico de la justicia, puede dejar de considerarse Derecho. En esos casos, no bastaría con decir que la norma fue aprobada siguiendo las reglas.
+
+Esta fórmula se relaciona con la suerte epistémica porque obliga a distinguir entre una ley simplemente discutible y una injusticia tan grave que resulta evidente. Por ejemplo, una orden de disparar a personas que intentan huir puede ser tan injusta que quien la aplica no pueda justificarla alegando que solo obedecía la ley. La fórmula pretende que, en casos extremos, la costumbre o la educación recibida no sirvan para ocultar una injusticia evidente.
+
+También plantea un problema de azar histórico y suerte moral. Si una persona obedeció una ley que en su momento era válida y, después de un cambio de régimen, se la castiga por ello, su responsabilidad parece depender de la época que le tocó vivir.
+
+Hart rechaza el planteamiento de Radbruch porque, a su juicio, confunde Derecho y moral y oculta el verdadero dilema: declarar nula a posteriori una ley que estuvo vigente rompe la seguridad jurídica de forma encubierta. Para Hart, si se quiere castigar a quienes actuaron bajo el régimen nazi, es más honesto aprobar una ley penal abiertamente retroactiva, asumiendo el coste de sacrificar la irretroactividad en un caso excepcional. Para Radbruch, no hay verdadera retroactividad, pues, aunque las leyes nazis permitieran ciertas conductas, estas ya estaban prohibidas por principios superiores de justicia. Dreier comparte esta postura y añade que el conflicto entre la ley vigente y la justicia debe resolverse a favor de esta última, procurando reparar los efectos de aplicar ese criterio después.
+
+Este debate refleja, por un lado, que la suerte resultante aparece porque la valoración de una conducta puede cambiar cuando cae el régimen. Si la dictadura hubiera continuado, quizá el acto habría seguido considerándose legal. Y, por otro lado, incide en que la suerte circunstancial consiste en que quien actuó bajo el nazismo no eligió vivir en ese sistema.
+
+Mientras Hart destaca que estos cambios históricos pueden afectar la seguridad jurídica, Radbruch sostiene que, ante la injusticia extrema, las circunstancias no sirven de excusa. Por eso considera que los jueces que dictaron sentencias de muerte injustas podrían explicar su conducta, pero no justificarla. El ethos del juez exige servir a la justicia incluso a costa de la propia vida.
+
+\section{El constructivismo ético y procedimental: neutralizar el azar mediante reglas de juego imparciales}
+
+El nacimiento del constructivismo ético se explica como respuesta al relativismo valorativo posterior a las guerras y dictaduras europeas. Dado que resulta imposible demostrar objetivamente contenidos materiales absolutos de justicia, el constructivismo traslada la objetividad al método: un principio o una norma son justos si resultan de un procedimiento racional regulado que garantice la imparcialidad. Este enfoque intenta eliminar la influencia del azar y de los intereses particulares en el momento de fijar las reglas básicas de la sociedad.
+
+\subsection{John Rawls y el «velo de la ignorancia»: un diseño contractualista para anular la lotería natural, social y la suerte moral}
+
+John Rawls retoma la tradición del contrato social de Locke, Rousseau y Kant para construir un modelo de justicia procedimental pura. Rawls parte de una situación hipotética denominada posición original, en la que individuos libres y racionales deben acordar los principios de justicia que regirán la estructura básica de su sociedad.
+
+Para evitar que los contratantes diseñen normas a su medida aprovechando sus ventajas previas, Rawls introduce el velo de la ignorancia. Detrás de este velo, nadie conoce su lugar en la sociedad, su posición o clase social, su suerte en la distribución de talentos y capacidades naturales (inteligencia, fuerza, sexo, color), ni tampoco su psicología particular (aversión al riesgo, optimismo o pesimismo) ni su concepción específica del bien. Lo único que saben son los hechos generales de la economía, la política y la psicología humana.
+
+En relación con nuestra pregunta central, el velo de la ignorancia funciona como un artificio teórico diseñado para anular hipotéticamente la lotería natural, la lotería social y la suerte moral en el momento fundacional del acuerdo. Al privar a las partes de información sobre sus circunstancias contingentes, nadie puede sacar partido de su buena suerte ni queda expuesto a su suerte epistémica o moral, garantizando así elecciones imparciales.
+
+\subsubsection{La regla maximin, los bienes primarios y los dos principios de la justicia}
+
+Como los sujetos tras el velo de la ignorancia desconocen sus fines particulares, pero son agentes racionales con algún plan de vida, necesitan asegurarse los bienes primarios, es decir, aquellos medios sociales omnivalentes que cualquier persona racional prefiere tener en mayor medida para poder desarrollar sus facultades morales: las libertades básicas, la libertad de movimiento y elección de ocupación, los poderes y prerrogativas de los cargos de responsabilidad, la renta y la riqueza, y las bases sociales del respeto a uno mismo.
+
+Al no poder calcular probabilidades sobre qué lugar ocuparán en la sociedad real cuando se levante el velo, las partes aplican la regla de racionalidad maximin: elegir entre las distintas alternativas aquella cuyo peor resultado posible sea mejor que el peor resultado de las demás opciones. Es una estrategia prudencial orientada a protegerse frente a la peor suerte posible. De este razonamiento se derivan los dos principios de justicia ordenados por estrictas reglas de prioridad:
+
+\begin{enumerate}
+  \item Primer principio (libertades básicas): Cada persona ha de tener un derecho igual al más amplio sistema total de libertades básicas compatible con un sistema similar de libertades para todos. Tiene prioridad léxica sobre el segundo principio: no cabe recortar libertades fundamentales a cambio de ventajas económicas.
+  \item Segundo principio (desigualdades socioeconómicas): Las desigualdades sociales y económicas deben disponerse de modo que: a) procuren el mayor beneficio a los menos aventajados (principio de diferencia), y b) estén vinculadas a cargos y posiciones abiertos a todos en condiciones de igualdad equitativa de oportunidades (con prioridad del apartado b sobre el a).
+\end{enumerate}
+
+Aquí se aprecia con claridad la respuesta rawlsiana a nuestra pregunta: aunque el Derecho no puede eliminar físicamente que unas personas nazcan con más talento o recursos que otras, el principio de diferencia gestiona y compensa institucionalmente el azar, permitiendo las desigualdades únicamente cuando mejoran la situación de los peor situados en la lotería natural y social.
+
+\subsubsection{Del constructivismo moral al «consenso entrecruzado» en sociedades pluralistas}
+
+Rawls revisa su planteamiento inicial al comprobar que las sociedades democráticas modernas se caracterizan por el hecho del pluralismo razonable: en ellas conviven doctrinas comprensivas religiosas, filosóficas y morales incompatibles entre sí, aunque todas razonables. Mantener una fundamentación basada en una única doctrina moral haría que la estabilidad del sistema dependiera de la contingencia histórica de qué visión del mundo fuese mayoritaria. Por ello, Rawls evoluciona desde el constructivismo moral hacia un constructivismo político centrado exclusivamente en la estructura básica del Estado. Su pieza clave es el consenso entrecruzado: los ciudadanos, desde sus distintas doctrinas comprensivas, convergen en apoyar una misma concepción política pública de la justicia —ajustada mediante el equilibrio reflexivo con nuestras convicciones ponderadas— en torno a las esencias constitucionales. De este modo, se limita la conflictividad derivada de la diversidad de creencias sin exigir que los ciudadanos abandonen sus convicciones últimas.
+
+\subsection{Jürgen Habermas y el consensualismo discursivo: la intersubjetividad frente a la suerte epistémica del sujeto solipsista}
+
+Habermas comparte con Kant y Rawls la apuesta por una ética formal, universalista y procedimental, pero critica un defecto central de ambos: tanto el imperativo categórico kantiano como la posición original rawlsiana operan de forma monológica y solipsista. En ellos, un único sujeto racional aislado imagina qué normas serían aceptables para todos los demás.
+
+Desde la perspectiva de la suerte epistémica, el sujeto solipsista tiene un límite insalvable: al deliberar en soledad, proyecta inevitablemente sus propios sesgos cognitivos, su horizonte cultural y su interpretación particular de las necesidades ajenas. Para superar esta limitación epistémica individual, Habermas sustituye el monólogo mental por un procedimiento real e intersubjetivo: una norma solo es válida cuando todos los afectados por ella pueden aceptar libremente las consecuencias y efectos secundarios que se seguirían de su observancia general.
+
+\subsubsection{La pragmática universal y la «comunidad ideal de habla» como filtro frente a la manipulación y el sesgo}
+
+Habermas confía en el procedimiento discursivo como antídoto frente a la contingencia, el sesgo y la manipulación; sitúa el núcleo de su propuesta en el lenguaje mismo y no en un cálculo solitario de la razón. Habermas formula el principio universal-procedimental: una norma solo es válida si quienes participan en el discurso pueden aceptarla teniendo en cuenta sus consecuencias para todos los posibles afectados. El criterio de legitimidad deja así de descansar en un contenido sustantivo previo o en la mera suma numérica de una mayoría —que también puede equivocarse— para depender de la corrección del procedimiento argumentativo.
+
+La pragmática universal cumple aquí una función fundante. Igual que existen estructuras sintácticas o gramaticales en el lenguaje, en el habla cotidiana opera una pragmática contenida en los actos comunicativos, accesible mediante una crítica trascendental. Cuando alguien escucha a otro, parte de una interpretación pragmática que presupone la orientación al entendimiento y la comprensión; sin esa confianza básica en la intención comunicativa, el intercambio lingüístico quedaría bloqueado. Clarificar esas reglas universales del habla permite sostener que el consenso racional no es una ocurrencia arbitraria, sino la actualización reflexiva de un potencial ya inscrito en la práctica comunicativa ordinaria.
+
+Ahora bien, los diálogos reales en la política y en el Derecho rara vez cumplen esas exigencias de forma espontánea. En la vida institucional intervienen asimetrías de información, distintas capacidades dialécticas, estrategias particulares, retórica, presiones o intereses de grupo que distorsionan tanto la deliberación como el acuerdo resultante. La «comunidad ideal de habla» (o de comunicación) establece un postulado regulativo y contrafáctico: un rasero crítico para depurar los consensos fácticos y detectar cuándo un acuerdo está viciado por la coacción o el engaño.
+
+En el desarrollo del texto, ese filtro procedimental se concreta en un conjunto de exigencias que ordenan el diálogo racional:
+
+\begin{itemize}
+  \item Participación abierta de todos los afectados, con deber de exponer argumentos, responder a críticas y defender pretensiones en condiciones de simetría.
+  \item Reconocimiento recíproco de los interlocutores como hablantes competentes, autónomos e iguales sujetos de derechos.
+  \item Renuncia expresa a la fuerza, la amenaza, la manipulación ideológica o el engaño, de modo que opere la «fuerza no coactiva del mejor argumento».
+  \item Validez ligada al cumplimiento efectivo de las reglas del procedimiento discursivo, y no a la simple imposición mayoritaria.
+\end{itemize}
+
+En clave de suerte epistémica y azar jurídico, este filtro no elimina el hecho de que los hablantes reales sean finitos, estén situados en contextos concretos o carguen con inercias culturales, pero sí ofrece un parámetro para fiscalizar el resultado.
+
+\subsubsection{Críticas al procedimentalismo: la imposible neutralidad absoluta y los presupuestos materiales latentes (Honneth)}
+
+Las objeciones contra la pretendida neutralidad del procedimentalismo discursivo señalan, por un lado, que el modelo habermasiano incorpora implícitamente una concepción liberal-individualista de la «persona moral» y una idea de «progreso racional» vinculada al contexto occidental, lo que desmiente su absoluta desafección valorativa.
+
+Por otro lado, destaca la crítica interna de que la ética discursiva no es puramente formal, sino que presupone un contenido material latente. Para que exista un diálogo libre de coacción y simétrico, la sociedad debe contar previamente con una infraestructura material, institucional y de reconocimiento social que garantice a todos los individuos condiciones reales de participación. Si se ignoran estas condiciones materiales previas, el procedimiento formal acaba reproduciendo las desigualdades reales y la mala suerte epistémica de quienes carecen de medios económicos, educativos o simbólicos para participar en igualdad de condiciones.
+
+\section{Las trampas de la neutralidad y la crisis de la ley en el Estado contemporáneo}
+
+Se examina cómo la promesa moderna de un Derecho neutral, universal y previsible entra en crisis en los Estados contemporáneos, revelando que el intento de eliminar por completo las particularidades del sujeto y el margen de valoración judicial produce nuevas injusticias e inseguridades.
+
+\subsection{La ficción del sujeto universal y autónomo: cómo la igualdad formal invisibiliza la mala suerte social, psicológica y material}
+
+La crítica a la igualdad formal, que invisibiliza la mala suerte epistémica, parte de que la pretensión de neutralidad y de razón universal es imposible y peligrosa, porque bajo esa apariencia suelen imponerse las narrativas de los grupos de poder. El modelo moderno de justicia presupone un individuo racional y universal, «ignorante de sus circunstancias», que pasa por alto los límites, carencias, miedos, errores, vínculos y condicionamientos psicológicos y sociológicos del sujeto real.
+
+Al tratar a todos como iguales en abstracto, la distribución formalmente igualitaria de derechos puede volverse injusta: quienes ocupan posiciones de poder cuentan con más recursos para materializarlos, mientras que la desigualdad real, la desprotección y la discriminación persisten. El texto señala que el sujeto actúa en esferas concretas —género, color, clase social y económica, marco cultural o religioso— que no cabe homogeneizar en un sujeto neutral ficticio, y vincula el sentido de las reglas a los juegos del lenguaje y las formas de vida de cada grupo.
+
+\subsection{El declive del modelo legicéntrico: hiperinflación normativa, pérdida de previsibilidad y traslado de la incertidumbre hacia el poder judicial}
+
+El tema objeto de examen traslada este diagnóstico al sistema de fuentes y a la aplicación judicial del Derecho. El Estado de Derecho continental se construyó sobre el modelo legicéntrico, cuyo objetivo era eliminar el azar y la arbitrariedad judicial mediante leyes generales, abstractas, claras, estables y prospectivas. Se confiaba en que la ley expresaba racionalmente la voluntad general y en que el juez se limitaría a aplicarla mediante un silogismo deductivo automático.
+
+Sin embargo, este modelo ha entrado en una profunda crisis por dos fenómenos convergentes:
+\begin{itemize}
+  \item La hiperinflación normativa y el deterioro de la ley: Para intentar responder a demandas sociales cada vez más complejas, el legislador produce normas de manera desmedida (la ley desmedida). Las leyes proliferan desde múltiples instancias (estatal, autonómica, supranacional), pierden generalidad y estabilidad, y destruyen la seguridad jurídica como capacidad de prever las consecuencias de nuestros actos.
+  \item El giro principialista y el traslado de la incertidumbre al poder judicial: Tras la Segunda Guerra Mundial se imponen Constituciones materiales cargadas de principios y derechos fundamentales. Como los principios no funcionan como reglas cerradas de todo o nada, sino como mandatos de optimización que colisionan entre sí, el silogismo subsuntivo resulta insuficiente y el peso de la decisión se traslada al juez mediante la ponderación. Aquí reaparece el debate iusfilosófico contemporáneo: mientras hay autores que alertan de que la ponderación entrega el Derecho a las preferencias axiológicas del juez —reintroduciendo la suerte epistémica y moral en cada sentencia—, otros defienden que el juicio ponderativo puede racionalizarse mediante exigencias estrictas de adecuación, necesidad, proporcionalidad en sentido estricto y justificación externa.
+\end{itemize}
+
+\section{La justicia en la decisión del caso concreto: ¿solución racional o suerte interpretativa?}
+
+\subsection{El agotamiento del silogismo exegético y el auge del neoconstitucionalismo principialista}
+
+En el apartado anterior hemos visto que una misma ley puede afectar de forma muy distinta a unas personas y a otras. ¿Qué ocurre cuando el juez tiene que aplicarla a un caso concreto? Pensemos en algo tan sencillo como un cartel a la entrada de un parque que dice «Prohibida la entrada de vehículos». Parece bastante claro que un coche no puede pasar. Pero ¿qué haríamos si se tratara de una ambulancia que entra para atender a una persona que se ha desmayado?
+
+Según el modelo del silogismo exegético, bastaría con partir de la norma general, comprobar los hechos y extraer la conclusión. En nuestro ejemplo, si está prohibida la entrada de vehículos y la ambulancia es un vehículo, tendríamos que concluir que ha incumplido la prohibición. Este razonamiento encaja con la idea que defendía el formalismo jurídico de que el juez debía limitarse a aplicar la voluntad del legislador.
+
+Este modelo tenía una ventaja que conviene tener en cuenta. Si sabemos de antemano qué regla se va a aplicar, podemos prever las consecuencias de nuestros actos. Además, si dos personas hacen lo mismo en las mismas circunstancias, lo razonable es que reciban el mismo trato, con independencia del juez que les toque. De ahí la importancia que se daba a la seguridad jurídica.
+
+La dificultad aparece al decidir qué significa exactamente la prohibición. Si su finalidad es proteger a las personas que pasean por el parque, ¿tendría sentido impedir que una ambulancia entrara a socorrer a una de ellas? Para responder hemos tenido que valorar la finalidad de la norma y las circunstancias en las que se produjo la entrada. Y lo hemos hecho antes incluso de llegar a la conclusión.
+
+Esta es una de las críticas que se hacen al formalismo en el tema 4. Tanto la selección de los hechos relevantes como la interpretación de la norma exigen que el juez tome decisiones. Además, aplicar la ley al pie de la letra puede llevar a una solución injusta si dejamos fuera precisamente aquello que hace diferente al caso. En el ejemplo, la urgencia de la asistencia cambia por completo la forma en que entendemos la conducta del conductor.
+
+Las críticas al formalismo ya habían cobrado fuerza a finales del siglo XIX. Tras la Segunda Guerra Mundial, la incorporación de derechos y principios a las constituciones dio un nuevo impulso a este debate. Para el neoconstitucionalismo principialista, el juez debe tener en cuenta esos principios al interpretar las leyes, sobre todo cuando la regla deja dudas o cuando su aplicación entra en conflicto con algún derecho fundamental.
+
+Esto nos lleva a distinguir dos preguntas que a veces mezclamos al hablar de una sentencia. ¿Cómo sabe el juez lo que ocurrió? Y, una vez aclarados los hechos, ¿qué solución jurídica está justificada? Podemos verlo si cambiamos un detalle del ejemplo. Imaginemos que se discute si la ambulancia entró realmente por una emergencia o si el conductor utilizó el parque como atajo.
+
+Un testigo asegura que vio al personal sanitario atender a alguien. El juez da por cierta su versión sin comprobar que, desde donde se encontraba, era imposible ver la zona de la intervención. Más tarde aparece un parte de asistencia que confirma que sí hubo una emergencia. El juez acertó, pero el testimonio en el que se basó no le permitía saberlo. Ahí encontramos la suerte epistémica tal y como la hemos definido al principio del trabajo.
+
+Que el parte aparezca a tiempo o se pierda puede depender del azar. Ahora bien, si el juez llega a conocerlo, comprueba su fiabilidad y lo contrasta con otras pruebas, tendrá buenas razones para aceptar que hubo una emergencia. Esta diferencia es importante porque una cosa es tener suerte al conseguir una prueba y otra acertar por casualidad al valorar los hechos.
+
+\subsection{La tesis de la «única respuesta correcta» frente al escepticismo sobre la ponderación}
+
+Supongamos ahora que todos estamos de acuerdo en que la ambulancia entró para atender una urgencia. Todavía queda por resolver si la prohibición se aplica también en ese supuesto. ¿Podemos defender que hay una respuesta jurídicamente mejor que las demás o depende, en último término, de quién juzgue el caso?
+
+Para Ronald Dworkin, incluso en los casos difíciles debemos buscar la interpretación que mejor encaje con el conjunto del ordenamiento y que mejor lo justifique a la luz de sus principios. En esa búsqueda tienen especial importancia los derechos individuales, que pueden hacerse valer frente a lo que resulte conveniente para la mayoría. A esto se refiere Dworkin cuando habla de los derechos como «triunfos».
+
+En el tema 4, la tesis de la «única respuesta correcta» se presenta como un ideal que orienta la labor del juez. Que dos jueces discrepen o que ninguno consiga demostrar de forma concluyente que tiene razón no significa que las dos soluciones estén igual de justificadas. También podemos tener dudas sobre cuál es la mejor respuesta aunque existan razones de peso a favor de una de ellas.
+
+Una de las objeciones que plantea Juan Antonio García Amado es que, al ponderar principios, el juez puede acabar dando preferencia a sus propias valoraciones frente a lo que establece una ley legítima y compatible con la Constitución. A Böckenförde le preocupa, además, quién termina decidiendo cuestiones que en una democracia corresponden al legislador. Si casi cualquier decisión legislativa puede revisarse a partir del peso que los jueces atribuyan a cada principio, ¿qué margen le queda al Parlamento?
+
+Estas críticas nos ayudan a precisar qué entendemos por «suerte interpretativa». Cuando alguien dice que ha tenido suerte con el juez que le ha tocado, suele dar a entender que otro podría haber resuelto el caso de forma distinta. Eso plantea un problema de igualdad si la diferencia depende de preferencias personales que el juez no puede justificar. Sin embargo, el simple desacuerdo entre jueces no demuestra que uno de ellos haya acertado por casualidad. Para valorar esa posibilidad tendríamos que examinar cómo ha llegado cada uno a su conclusión.
+
+\subsection{La ponderación racional y la doble justificación como herramientas para domesticar —sin suprimir— la contingencia judicial}
+
+¿Cómo podemos comprobar entonces si una sentencia está bien razonada? El tema 4 distingue entre la justificación interna y la externa. La interna consiste en comprobar si la conclusión se sigue de las premisas que ha aceptado el juez. La externa obliga a dar un paso atrás y preguntarnos qué motivos tenía para aceptar esas premisas.
+
+Volvamos al parque. Si el juez entiende que la prohibición deja fuera a los vehículos que acuden a una emergencia y considera probado que la ambulancia iba a atender una urgencia, se entiende por qué concluye que el conductor no infringió la norma. Esa sería la justificación interna. Para justificar externamente la decisión tendrá que explicar tanto por qué interpreta así la prohibición como qué pruebas le permiten afirmar que la emergencia fue real.
+
+Aquí se ve con claridad el problema de la suerte epistémica. El razonamiento anterior podría ser impecable desde el punto de vista lógico aunque el juez se hubiera basado únicamente en lo que dijo el testigo que no podía ver la intervención. Al exigirle que explique por qué considera fiable ese testimonio, resulta más fácil detectar el fallo y discutirlo antes de dar el hecho por probado.
+
+La justificación externa también es importante cuando entran en conflicto dos principios. Pensemos en un periódico que quiere informar sobre la gestión de una residencia de mayores y dispone de imágenes en las que se reconoce a varios residentes. Hay un interés público en conocer las condiciones del centro, pero las personas que aparecen en las imágenes también tienen derecho a que se respete su intimidad. ¿Hasta dónde estaría justificado limitar la publicación?
+
+Para analizar un conflicto de este tipo, Robert Alexy propone examinar la proporcionalidad de la medida. Primero habría que valorar si prohibir la publicación de las imágenes serviría para proteger la intimidad de los residentes, es decir, si la medida es idónea. Después habría que estudiar si es necesaria. Si ocultar los rostros y los demás datos identificativos ofreciera la misma protección, sería difícil justificar una prohibición total.
+
+Si aun así fuera posible reconocer a los residentes, quedaría por valorar la proporcionalidad en sentido estricto. Habría que preguntarse qué aporta a la información mostrar esas imágenes y hasta qué punto se expone la vida privada de quienes aparecen en ellas. La idea que recoge Alexy en su ley de la ponderación es que, cuanto más se limite un derecho, más importantes tendrán que ser las razones que justifiquen esa limitación. Su fórmula del peso pretende ordenar estas valoraciones, aunque sigue correspondiendo al juez explicar el peso que atribuye a cada una.
+
+En este mismo ejemplo podemos ver cómo interviene la suerte moral resultante. Imaginemos que dos jueces estudian casos prácticamente iguales y, tras tomar las mismas precauciones, permiten publicar las imágenes con los rostros ocultos. En uno de los casos, alguien que conoce la habitación reconoce a un residente por un detalle que ninguno de los jueces podía prever y difunde su identidad. En el otro, nadie reconoce a los afectados.
+
+Es fácil que, al conocer el daño sufrido por el residente, seamos más duros con el primer juez. Pero si ambos actuaron con el mismo cuidado y disponían de la misma información, ¿merece uno más reproche que el otro? Hablamos de suerte moral cuando esa diferencia en nuestra valoración se debe a un resultado que escapaba a su control. Si el juez hubiera pasado por alto una advertencia clara sobre el riesgo de identificación, sí tendríamos una razón para reprocharle su falta de cuidado, incluso aunque al final nadie hubiera reconocido al residente.
+
+Por eso nos parece acertado el «eclecticismo razonable» que se defiende al final del tema 4. Las reglas permiten que podamos prever cómo se resolverán casos parecidos y los principios ayudan a justificar por qué una circunstancia concreta merece un trato diferente. A la pregunta que planteábamos al principio responderíamos que una decisión judicial puede ser racional aunque el juez no tenga la certeza de acertar. Para saber si decidió bien, importa reconstruir qué podía conocer y qué podía prever en aquel momento. De lo contrario, corremos el riesgo de dar por bueno un razonamiento débil porque acertó de casualidad o de culpar a un juez prudente por algo que solo parecía evidente una vez ocurrido.
+
+\section{Conclusiones finales: la gestión crítica de lo inevitable}
+
+\subsection{Respuesta a la pregunta de investigación: la imposibilidad estructural de erradicar por completo el azar, la suerte epistémica y la suerte moral del sistema jurídico}
+
+¿Se puede eliminar la suerte epistémica, la suerte moral y el azar del sistema jurídico, o únicamente cabe gestionarlos y limitarlos mediante garantías racionales y procedimentales? Después de analizar cómo se elaboran las leyes, cómo se conocen los hechos y cómo se atribuye la responsabilidad, creemos que solo cabe la segunda opción. Ahora bien, reconocer que siempre habrá un margen de incertidumbre nos obliga a precisar qué parte de una injusticia se podía haber evitado.
+
+Al empezar el trabajo nos resultaba más fácil reconocer la suerte en un accidente que en la elaboración de una ley. Sin embargo, antes de que se produzca cualquier conflicto ya hay algo que nadie ha elegido. Nacemos en una época, bajo unas leyes y en unas condiciones familiares y económicas concretas. Todo ello influye en los derechos que tenemos reconocidos, en nuestras posibilidades de ejercerlos e incluso en lo que hemos aprendido a considerar justo.
+
+Pensemos en los dos ciudadanos que viven bajo una ley que les prohíbe criticar al Gobierno. Uno obedece por miedo y el otro porque ha crecido convencido de que cuestionar a la autoridad está mal. Desde fuera vemos la misma conducta. Si queremos valorar su responsabilidad, en cambio, necesitamos saber qué alternativas tenían y hasta dónde podían cuestionar lo que se les exigía. La distinción entre obligación legal, política y moral nos ha servido para separar tres cuestiones que en ese ejemplo se confunden con facilidad. ¿Qué exige la ley? ¿Qué razones tiene el Estado para exigir obediencia? ¿Puede cada ciudadano defender en conciencia lo que hace?
+
+El debate entre Hart y Radbruch muestra hasta qué punto importa esta distinción cuando cambia un régimen político. Para Hart, reconocer que una norma injusta formaba parte del Derecho vigente permite afrontar abiertamente el problema de castigar después conductas que aquella norma amparaba. Para Radbruch, la injusticia puede llegar a ser tan extrema que la ley deba ceder ante la justicia. Aunque discrepan sobre la validez de esas normas, el debate nos deja una advertencia. Sería demasiado fácil juzgar a quien vivió bajo una dictadura como si hubiera tenido nuestras mismas opciones, y también lo sería justificar cualquier conducta alegando que en aquella época era legal.
+
+Volvamos al ejemplo de los dos conductores que cometen la misma imprudencia. Justo cuando uno de ellos pasa por la calle, un peatón cruza y resulta herido. El otro conductor tiene la suerte de que nadie cruce en ese momento. Si nos preguntamos por qué solo uno de los dos causó un daño, parte de la explicación está en el azar. La pregunta cambia cuando nos planteamos si ese conductor merece un reproche moral mayor por haber tenido peor suerte.
+
+Ahí es donde vemos la diferencia entre el azar y la suerte moral. Que haya una persona herida importa, entre otras razones, porque ha sufrido un daño que debe repararse. Lo que nos parece más difícil de justificar es que, solo por conocer el desenlace, consideremos que uno de los conductores fue más imprudente que el otro. Antes de valorar su responsabilidad conviene preguntarse qué riesgo asumió cada uno y qué podía haber hecho para evitarlo.
+
+Esta dificultad afecta directamente a la justificación del castigo. Si defendemos una pena porque la persona la merece, tendremos que explicar qué parte de lo ocurrido podemos atribuirle. Si la defendemos por su capacidad para prevenir futuros delitos, habrá que preguntarse además qué límites ponemos al castigo de una persona en beneficio de las demás. A nuestro juicio, tener en cuenta la educación recibida, el entorno o las presiones sufridas ayuda a valorar el margen de decisión que tuvo cada uno. Dar por hecho que alguien era incapaz de decidir por el simple hecho de haber crecido en un entorno difícil sería otra forma de juzgarlo por su origen.
+
+Supongamos ahora que un testigo identifica correctamente al conductor que atropelló al peatón, aunque desde donde estaba apenas podía distinguir su cara. Si el tribunal da por buena esa identificación sin contrastarla y acierta por casualidad, aparece la suerte epistémica. Sabemos que el problema está en la forma de llegar a la conclusión porque, con ese mismo testimonio y siguiendo el mismo razonamiento, el tribunal podría haber señalado a una persona inocente.
+
+El ejemplo también nos permite distinguir entre lo que ocurrió y lo que se ha conseguido demostrar en un juicio. Los hechos no cambian porque las partes cuenten versiones distintas. Lo que puede cambiar al escuchar a ambas es nuestra capacidad para detectar una contradicción o descubrir que hemos dado algo por supuesto. Incluso una prueba encontrada por casualidad puede ser muy fiable. Lo preocupante es que la verdad de la conclusión dependa de la casualidad porque las razones que la sostienen son demasiado débiles.
+
+¿Por qué hablamos entonces de una imposibilidad estructural? Porque, incluso si las instituciones funcionaran bien, el legislador tendría que redactar normas para situaciones que todavía no se han producido, el juez tendría que reconstruir un pasado que no presenció y las personas seguirían sin controlar todas las consecuencias de sus actos. Mejorar los procedimientos permite evitar muchos errores concretos, pero difícilmente puede garantizar que todas las decisiones futuras sean acertadas.
+
+De ahí que nos parezca importante distinguir entre lo que se escapa al control de las personas y lo que el propio sistema jurídico decide hacer con ello. Que un peatón cruce en un momento determinado puede depender de la casualidad. El peso que damos a ese hecho al juzgar al conductor es una decisión que tenemos que justificar.
+
+\subsection{Hacia un positivismo crítico y dinámico: la exigencia de procedimientos depurados, garantías procesales y responsabilidad argumentativa para impedir que la injusticia se disfrace de fatalidad}
+
+Al hablar de un positivismo crítico y dinámico recuperamos la figura del jurista crítico que planteábamos al principio del trabajo. Para saber qué Derecho se aplica a un caso hay que partir de las normas vigentes y de los criterios de validez del ordenamiento. Aun así, sigue teniendo sentido preguntarse si esas normas son justas, a quién perjudican y qué razones tenemos para mantenerlas. Una ley puede llevar años en vigor y seguir mereciendo una crítica de fondo.
+
+Las exigencias de Fuller nos permiten ver qué significa esto en la práctica. Si una norma es difícil de conocer, se contradice con otra o cambia constantemente, cumplirla puede acabar dependiendo de tener acceso a un buen asesoramiento. En esas condiciones, atribuir el incumplimiento a la mala suerte del ciudadano dejaría fuera una parte del problema que sí corresponde resolver a las instituciones. El legislador puede aclarar la norma, corregir la contradicción y dar tiempo a sus destinatarios para adaptarse.
+
+Ahora bien, una ley perfectamente comprensible también puede repartir de forma injusta las ventajas y las cargas. El velo de la ignorancia de Rawls nos ofrece una forma de poner a prueba las reglas que defendemos. ¿Aceptaríamos que la calidad de la defensa en un juicio dependiera de cuánto dinero pudiéramos pagar si todavía no supiéramos qué recursos iba a tener nuestra familia? Vista desde esa posición, la asistencia jurídica a quien carece de medios se entiende como una garantía que cualquiera de nosotros tendría razones para exigir.
+
+El ejercicio de Rawls deja abierta otra pregunta. ¿Cómo sabemos qué obstáculos encuentran otras personas si nunca les hemos preguntado? La propuesta de Habermas da importancia a que quienes van a verse afectados por una norma puedan discutir las razones que la justifican. A su vez, la crítica de Honneth nos recuerda que para intervenir en esa discusión hace falta que los demás nos reconozcan como interlocutores. Es difícil hablar de igualdad si a unos se les presupone credibilidad y otros tienen que demostrar, antes de empezar, que su experiencia merece ser escuchada.
+
+En esto coinciden, desde perspectivas distintas, algunas de las críticas comunitaristas, feministas y de los estudios jurídicos críticos que hemos analizado. Cuando se redacta una regla pensando en un ciudadano supuestamente neutral, es fácil dar por normales las condiciones de vida de un grupo concreto. Basta pensar en un trámite que solo se puede realizar presencialmente por la mañana. El horario es el mismo para todos, pero su coste cambia mucho para quien pierde una jornada de trabajo o tiene a otra persona a su cuidado. Si conocemos ese obstáculo y podemos ofrecer otra vía, seguir atribuyéndolo a la mala suerte de cada uno resulta difícil de defender.
+
+Algo parecido ocurre durante el juicio. En el ejemplo del atropello, la defensa debería poder preguntar al testigo a qué distancia estaba, qué iluminación había y cuánto tiempo vio al conductor. Puede que, después de escuchar sus respuestas, el propio tribunal cambie de opinión sobre la fiabilidad de la identificación. Ese es el valor de la contradicción como garantía procesal. Permite poner a prueba una versión de los hechos antes de que se convierta en el fundamento de una condena.
+
+También importa quién tiene la posibilidad real de discutir esa versión. Como vimos al estudiar las críticas a la igualdad formal, dos personas pueden tener reconocido el mismo derecho y encontrarse en condiciones muy distintas para ejercerlo. De poco sirve poder cuestionar un informe técnico si una de las partes carece de los medios o de la asistencia necesaria para entenderlo. Por eso, al valorar un procedimiento, nos interesa saber si la persona pudo defenderse de manera efectiva.
+
+También hemos visto por qué la codificación y la aplicación mecánica de la ley no consiguieron la certeza que prometían. Por muchas reglas que se redacten, alguien tendrá que interpretar su alcance. La propuesta de Dworkin nos parece valiosa porque exige seguir buscando la respuesta que mejor respete los derechos en juego, incluso cuando el caso es difícil. Al mismo tiempo, las objeciones de García Amado y Böckenförde nos llevan a preguntarnos quién controla al juez cuando recurre a un principio para apartarse de una regla aprobada democráticamente.
+
+En este punto cobra sentido el «eclecticismo razonable» que defendíamos en el apartado anterior. Si el juez considera que una circunstancia justifica tratar un caso de manera distinta, debe identificarla y explicar por qué esa misma razón serviría para otros casos parecidos. La ponderación de Alexy permite concretar esa exigencia. En el ejemplo del reportaje sobre la residencia, quien propone impedir la publicación tendría que explicar por qué ocultar los datos que permiten identificar a los residentes sería insuficiente. Así podemos discutir una decisión concreta en lugar de limitarnos a afirmar que la intimidad o la libertad de información nos parece más importante.
+
+Al juez, por su parte, le corresponde explicar qué hechos considera probados, por qué acepta unas pruebas y descarta otras y cómo llega desde la norma hasta la decisión. Aquí se aprecia la utilidad de la doble justificación que estudiamos en el apartado anterior. Si la defensa ha demostrado que el testigo apenas podía ver al conductor, afirmar en la sentencia que su declaración «resulta convincente» deja sin responder la principal objeción. Una explicación suficiente permite a la persona afectada conocer las razones de la decisión y, en su caso, impugnarlas.
+
+Esa responsabilidad de dar razones también nos afecta como ciudadanos. Cuando conocemos una sentencia a través de un titular, solemos conocer antes el desenlace que las pruebas. Podemos acabar reprochando a un juez que no previera algo que a nosotros nos parece evidente precisamente porque ya sabemos cómo terminó. Una actitud crítica exige preguntarnos qué información estaba disponible entonces y qué dudas quedaron sin resolver. Para que podamos hacerlo, las instituciones tienen que explicar sus decisiones de forma comprensible.
+
+El carácter dinámico de la propuesta se entiende mejor cuando un mismo problema se repite. Si varias condenas se revisan porque las identificaciones se hicieron en malas condiciones, corregir cada sentencia deja pendiente una cuestión. ¿Qué está fallando en la forma de recoger y comprobar esos testimonios? Revisar el procedimiento a partir de los errores detectados puede evitar que la siguiente persona dependa de tener la suerte de que alguien descubra el fallo a tiempo.
+
+Al final, la pregunta que nos parece más útil ante una decisión injusta es qué podía haber hecho de otra manera cada persona o institución con la información que tenía entonces. A veces descubriremos que el daño era imprevisible. Otras veces veremos que alguien pudo comprobar una prueba, escuchar una objeción o corregir una norma y no lo hizo. En esos casos, hablar de mala suerte sería una forma de eludir responsabilidades. Ese es, para nosotros, el límite que el Derecho debe poner al azar.
+
+\end{document}
